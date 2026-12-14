@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlux | Acesso à área do cliente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="adoption-home">
+  <div class="app-shell">
+    <aside class="left-nav">
+      <a class="brand" href="index.html"><span class="brand-mark">🐾</span><span><strong>Pawlux</strong><small>Clínica Veterinária</small></span></a>
+      <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+      <p class="nav-label">MENU PRINCIPAL</p>
+      <nav id="primary-navigation" class="side-links" aria-label="Navegação principal">
+        <a href="index.html"><span>⌂</span>Início</a><a href="services.html"><span>✦</span>Serviços</a><a href="appointment.html"><span>▣</span>Agendar consulta</a><a href="about.html"><span>♡</span>Sobre a clínica</a><a href="contact.html"><span>✉</span>Contato</a>
+      </nav>
+      <div class="nav-bottom">
+        <div class="help-card"><span>♡</span><b>O cuidado que seu<br>pet merece.</b><p>Agende uma consulta.</p><a href="appointment.html">Escolher horário <span>→</span></a></div>
+        <a class="profile-link current" href="account.html"><span class="profile-icon">♙</span><span><b>Área do cliente</b><small>Entrar ou criar conta</small></span><span class="profile-arrow">›</span></a>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="breadcrumb"><a href="index.html">Pawlux</a> <span>/</span> Área do cliente</div>
+        <div class="top-actions"><a class="top-icon" href="account.html" aria-label="Área do cliente">♙</a><a class="book-btn" href="appointment.html">Agendar consulta <span>→</span></a></div>
+      </header>
+      <main class="content account-content">
+        <section class="auth-panel">
+          <div class="auth-visual">
+            <span class="eyebrow">CUIDADO PAWLUX</span>
+            <h1>Saúde e carinho<br>em cada fase<br><em>da vida.</em></h1>
+            <p>Acesse sua área para acompanhar as solicitações de consulta do seu pet.</p>
+            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=800&q=85" alt="Veterinária cuidando de um cachorro">
+            <span class="auth-heart">♡</span>
+          </div>
+          <div class="auth-card">
+            <span class="eyebrow">BEM-VINDO À PAWLUX</span>
+            <h2 id="auth-title">Que bom ter você de volta.</h2>
+            <p id="auth-description">Entre para acompanhar os pedidos de consulta.</p>
+            <div class="auth-tabs" role="tablist" aria-label="Entrar ou criar conta">
+              <button type="button" class="selected" data-auth-tab="login" role="tab" aria-selected="true">Entrar</button>
+              <button type="button" data-auth-tab="register" role="tab" aria-selected="false">Criar conta</button>
+            </div>
+            <form id="login-form" class="auth-form" data-auth-form="login">
+              <label>E-mail<input name="email" type="email" placeholder="voce@email.com" autocomplete="email" required></label>
+              <label>Senha<input name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" required></label>
+              <button type="submit" class="primary">Entrar na minha conta <span>→</span></button>
+            </form>
+            <form id="register-form" class="auth-form" data-auth-form="register" hidden>
+              <label>Seu nome<input name="name" type="text" placeholder="Como podemos chamar você?" autocomplete="name" required></label>
+              <label>E-mail<input name="email" type="email" placeholder="voce@email.com" autocomplete="email" required></label>
+              <label>Crie uma senha<input name="password" type="password" placeholder="Pelo menos 8 caracteres" autocomplete="new-password" minlength="8" required></label>
+              <label>Confirme sua senha<input name="confirm-password" type="password" placeholder="Digite a senha novamente" autocomplete="new-password" minlength="8" required></label>
+              <button type="submit" class="primary">Criar minha conta <span>→</span></button>
+            </form>
+            <p id="auth-status" class="auth-status" role="status" aria-live="polite"></p>
+            <p class="auth-disclaimer">Demonstração visual: este formulário não usa um servidor de autenticação. Não informe uma senha real.</p>
+          </div>
+        </section>
+      </main>
+      <footer class="footer"><span>© 2025 Pawlux Clínica Veterinária</span><span>Saúde e carinho em cada fase da vida <b>♥</b></span></footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

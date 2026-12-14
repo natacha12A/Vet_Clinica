@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawlux | Agendar consulta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="adoption-home">
+  <div class="app-shell">
+    <aside class="left-nav">
+      <a class="brand" href="index.html"><span class="brand-mark">🐾</span><span><strong>Pawlux</strong><small>Clínica Veterinária</small></span></a>
+      <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+      <p class="nav-label">MENU PRINCIPAL</p>
+      <nav id="primary-navigation" class="side-links" aria-label="Navegação principal">
+        <a href="index.html"><span>⌂</span>Início</a><a href="services.html"><span>✦</span>Serviços</a><a class="active" href="appointment.html"><span>▣</span>Agendar consulta</a><a href="about.html"><span>♡</span>Sobre a clínica</a><a href="contact.html"><span>✉</span>Contato</a>
+      </nav>
+      <div class="nav-bottom"><div class="help-card"><span>♡</span><b>O cuidado que seu<br>pet merece.</b><p>Agende uma consulta.</p><a href="#appointment-form">Escolher horário <span>→</span></a></div><a class="profile-link" href="account.html"><span class="profile-icon">♙</span><span><b>Área do cliente</b><small>Entrar ou criar conta</small></span><span class="profile-arrow">›</span></a></div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar"><div class="breadcrumb"><a href="index.html">Pawlux</a> <span>/</span> Agendar consulta</div><div class="top-actions"><a class="top-icon" href="account.html" aria-label="Área do cliente">♙</a><a class="book-btn" href="client.html">Meus agendamentos <span>→</span></a></div></header>
+      <main class="content">
+        <section class="page-intro"><span class="eyebrow">CUIDADO COM HORA MARCADA</span><h1>Solicite uma consulta</h1><p>Conte um pouco sobre você e seu pet, e indique o melhor período. A equipe confirmará a disponibilidade do horário.</p></section>
+        <section class="appointment-layout">
+          <form id="appointment-form" class="contact-form appointment-form">
+            <h2>Dados do tutor</h2>
+            <div class="form-row"><label>Seu nome<input name="owner" type="text" autocomplete="name" placeholder="Nome completo" required></label><label>Telefone<input name="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></label></div>
+            <h2 class="pet-form-heading">Sobre seu pet</h2>
+            <div class="form-row"><label>Nome do pet<input name="pet" type="text" placeholder="Nome do seu companheiro" required></label><label>Espécie<select name="species" required><option value="">Selecione</option><option value="Cão">Cão</option><option value="Gato">Gato</option><option value="Ave / pássaro">Ave / pássaro</option><option value="Coelho">Coelho</option><option value="Roedor">Roedor</option><option value="Equino">Equino</option><option value="Bovino">Bovino</option><option value="Outro animal">Outro animal</option></select></label></div>
+            <div class="form-row"><label>Tipo de atendimento<select name="service" required><option value="">Selecione</option><option>Consulta veterinária</option><option>Vacinação</option><option>Consulta preventiva</option><option>Retorno</option><option>Atendimento de grande porte</option><option>Outro (descreva abaixo)</option></select></label><label>Data preferida<input name="date" type="date" required></label></div>
+            <label>Período de preferência<select name="period" required><option value="">Selecione</option><option>Manhã</option><option>Tarde</option><option>Tenho flexibilidade</option></select></label>
+            <label>Localidade do atendimento<input name="location" type="text" placeholder="Cidade ou região (importante para animais de grande porte)"></label>
+            <label>Observações<textarea name="notes" placeholder="Conte brevemente o motivo da consulta ou informe outra espécie..."></textarea></label>
+            <button type="submit" class="primary">Solicitar horário <span>→</span></button>
+            <p id="appointment-status" class="appointment-status" role="status" aria-live="polite"></p>
+          </form>
+          <aside class="appointment-aside">
+            <span class="eyebrow">ANTES DE ENVIAR</span>
+            <h2>Vamos cuidar bem do seu pet.</h2>
+            <p>Este formulário registra sua preferência para demonstração. A clínica ainda precisa confirmar o dia e o horário.</p>
+            <div class="appointment-tip"><span>♡</span><div><b>Espécies atendidas</b><small>Cães, gatos, aves, pequenos mamíferos e animais de grande porte. A disponibilidade varia conforme a espécie e a localidade.</small></div></div>
+            <div class="appointment-tip"><span>✚</span><div><b>É uma urgência?</b><small>Procure um hospital veterinário 24 horas. Este formulário não é monitorado em tempo real.</small></div></div>
+            <a class="aside-contact" href="contact.html">Ficou com dúvida? Fale conosco <span>→</span></a>
+          </aside>
+        </section>
+      </main>
+      <footer class="footer"><span>© 2025 Pawlux Clínica Veterinária</span><span>Saúde e carinho em cada fase da vida <b>♥</b></span></footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
