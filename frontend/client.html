@@ -7,12 +7,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script>try { if (localStorage.getItem('pawlux-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="adoption-home">
   <div class="app-shell">
     <aside class="left-nav">
-      <a class="brand" href="index.html"><span class="brand-mark">🐾</span><span><strong>Meown</strong><small>Clínica Veterinária</small></span></a>
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt=""><span><strong>Meown</strong><small>Clínica Veterinária</small></span></a>
       <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
       <p class="nav-label">MENU PRINCIPAL</p>
       <nav id="primary-navigation" class="side-links" aria-label="Navegação principal">
@@ -35,7 +36,7 @@
           <div class="client-avatar">♡</div>
         </section>
         <section class="client-summary">
-          <article><span>▣</span><div><b>Agendamentos</b><p>Veja os pedidos enviados nesta sessão.</p><a href="#meus-agendamentos">Ver agendamentos <span>→</span></a></div></article>
+          <article><span>▣</span><div><b>Agendamentos</b><p>Veja os pedidos associados a esta conta.</p><a href="#meus-agendamentos">Ver agendamentos <span>→</span></a></div></article>
           <article><span>♡</span><div><b>Agendar consulta</b><p>Solicite um horário para seu pet.</p><a href="appointment.html">Preencher formulário <span>→</span></a></div></article>
           <article><span>✉</span><div><b>Precisa de ajuda?</b><p>Fale com a equipe sobre o atendimento.</p><a href="contact.html">Entrar em contato <span>→</span></a></div></article>
         </section>
@@ -44,11 +45,11 @@
           <div id="appointments-list" class="appointment-list"></div>
         </section>
         <section class="client-account-card">
-          <div><span class="eyebrow">DADOS DA CONTA</span><h2>Seu perfil</h2><p>Este e-mail foi informado ao entrar nesta demonstração.</p></div>
+          <div><span class="eyebrow">DADOS DA CONTA</span><h2>Seu perfil</h2><p>Conta criada neste protótipo.</p></div>
           <div class="client-email"><span>E-mail</span><b id="client-email"></b></div>
         </section>
         <section class="client-pet-callout"><div><span class="eyebrow">CUIDADO EM DIA</span><h2>Pronto para agendar?</h2><p>Envie sua preferência de dia e período para a equipe.</p><a class="primary" href="appointment.html">Agendar consulta <span>→</span></a></div><img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=550&q=80" alt="Gato recebendo atendimento veterinário"></section>
-        <p class="client-demo-note">Esta área é uma demonstração. Os dados de agendamento ficam apenas nesta aba e não são enviados à clínica.</p>
+        <p class="client-demo-note">Os pedidos são salvos no MySQL e aguardam confirmação da clínica. A sessão será encerrada quando o servidor reiniciar.</p>
       </main>
       <footer class="footer"><span>© 2025 Meown Clínica Veterinária</span><span>Saúde e carinho em cada fase da vida <b>♥</b></span></footer>
     </div>

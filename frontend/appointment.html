@@ -7,12 +7,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <script>try { if (localStorage.getItem('pawlux-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="adoption-home">
   <div class="app-shell">
     <aside class="left-nav">
-      <a class="brand" href="index.html"><span class="brand-mark">🐾</span><span><strong>Meown</strong><small>Clínica Veterinária</small></span></a>
+      <a class="brand" href="index.html"><img class="brand-mark" src="logo.png" alt=""><span><strong>Meown</strong><small>Clínica Veterinária</small></span></a>
       <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
       <p class="nav-label">MENU PRINCIPAL</p>
       <nav id="primary-navigation" class="side-links" aria-label="Navegação principal">
@@ -40,7 +41,7 @@
           <aside class="appointment-aside">
             <span class="eyebrow">ANTES DE ENVIAR</span>
             <h2>Vamos cuidar bem do seu pet.</h2>
-            <p>Este formulário registra sua preferência para demonstração. A clínica ainda precisa confirmar o dia e o horário.</p>
+            <p>O pedido é salvo no MySQL, mas a clínica ainda precisa confirmar o dia e o horário. Entre na sua conta antes de solicitar para ver o pedido na área do cliente.</p>
             <div class="appointment-tip"><span>♡</span><div><b>Espécies atendidas</b><small>Cães, gatos, aves, pequenos mamíferos e animais de grande porte. A disponibilidade varia conforme a espécie e a localidade.</small></div></div>
             <div class="appointment-tip"><span>✚</span><div><b>É uma urgência?</b><small>Procure um hospital veterinário 24 horas. Este formulário não é monitorado em tempo real.</small></div></div>
             <a class="aside-contact" href="contact.html">Ficou com dúvida? Fale conosco <span>→</span></a>
@@ -50,7 +51,6 @@
       <footer class="footer"><span>© 2025 Meown Clínica Veterinária</span><span>Saúde e carinho em cada fase da vida <b>♥</b></span></footer>
     </div>
   </div>
-  <script src="script.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

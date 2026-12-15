@@ -7,7 +7,7 @@ button,input { font:inherit; }
 .app-shell { min-height:100vh; }
 .left-nav { width:238px; position:fixed; inset:0 auto 0 0; z-index:5; display:flex; flex-direction:column; padding:28px 18px 18px; background:#fff; border-right:1px solid var(--line); }
 .brand { display:flex; align-items:center; gap:10px; padding:0 10px; color:var(--green); line-height:1; }
-.brand-mark { width:40px; height:40px; display:grid; place-items:center; border-radius:13px; background:#eaf3ed; font-size:22px; }
+.brand-mark { width:40px; height:40px; display:block; flex:0 0 auto; border-radius:50%; background:transparent; object-fit:contain; }
 .brand strong { display:block; font-family:"Manrope",sans-serif; font-size:21px; }
 .brand small { display:block; margin-top:5px; color:#89928d; font-size:10px; letter-spacing:.6px; }
 .nav-label { margin:48px 10px 12px; color:#a0aaa4; font-size:9px; font-weight:700; letter-spacing:1.2px; }
@@ -165,7 +165,7 @@ button,input { font:inherit; }
 
 body.adoption-home { --green:#727b5b; --dark:#382c24; --text:#3e342c; --muted:#827970; --line:#eae2d8; --bg:#faf7f1; background:#faf7f1; }
 .adoption-home .left-nav { background:#fffdf9; border-color:#eee7dd; }
-.adoption-home .brand-mark { border-radius:50%; background:#efeadf; }
+.adoption-home .brand-mark { border-radius:50%; background:transparent; }
 .adoption-home .side-links a.active { color:#596348; background:#eff0e7; }
 .adoption-home .side-links a.active span,.adoption-home .side-links a:hover { color:#596348; }
 .adoption-home .help-card { background:#f0efe5; }
@@ -467,3 +467,182 @@ body.adoption-home { --green:#727b5b; --dark:#382c24; --text:#3e342c; --muted:#8
   html { scroll-behavior:auto; }
   *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; animation-duration:.01ms!important; }
 }
+
+html[data-theme="dark"] { color-scheme:dark; --green:#b8c796; --dark:#f0e8dc; --text:#e8e1d6; --muted:#b3aa9f; --line:#45463f; --bg:#1b1c19; --mint:#2b3028; }
+html[data-theme="dark"] body { color:var(--text); background:var(--bg); }
+html[data-theme="dark"] body.adoption-home { --green:#b8c796; --dark:#f0e8dc; --text:#e8e1d6; --muted:#b3aa9f; --line:#45463f; --bg:#1b1c19; }
+html[data-theme="dark"] .left-nav,
+html[data-theme="dark"] .footer,
+html[data-theme="dark"] .category,
+html[data-theme="dark"] .popular,
+html[data-theme="dark"] .service-card,
+html[data-theme="dark"] .service-detail,
+html[data-theme="dark"] .contact-form,
+html[data-theme="dark"] .contact-info,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .auth-panel,
+html[data-theme="dark"] .client-summary article,
+html[data-theme="dark"] .client-account-card,
+html[data-theme="dark"] .appointment-record,
+html[data-theme="dark"] .appointment-empty,
+html[data-theme="dark"] .species-categories .pet-category,
+html[data-theme="dark"] .testimonial-grid blockquote { color:var(--text); background:#242622; border-color:var(--line); }
+html[data-theme="dark"] .main-area { background:var(--bg); }
+html[data-theme="dark"] .topbar { background:rgba(29,30,27,.95); border-color:var(--line); }
+html[data-theme="dark"] .breadcrumb,
+html[data-theme="dark"] .side-links a,
+html[data-theme="dark"] .top-icon,
+html[data-theme="dark"] .profile-arrow,
+html[data-theme="dark"] .nav-label { color:#b9b4a9; }
+html[data-theme="dark"] .breadcrumb span { color:#777970; }
+html[data-theme="dark"] .brand small,
+html[data-theme="dark"] .profile-link small { color:#aaa69b; }
+html[data-theme="dark"] .category>span,
+html[data-theme="dark"] .profile-link.current,
+html[data-theme="dark"] .profile-link.current .profile-icon { background:#34382f; }
+html[data-theme="dark"] .side-links a:hover,
+html[data-theme="dark"] .side-links a.active { color:#d5dfb9; background:#33382e; }
+html[data-theme="dark"] .side-links a.active span,
+html[data-theme="dark"] .side-links a:hover span { color:#d5dfb9; }
+html[data-theme="dark"] .help-card { background:#2b2e27; }
+html[data-theme="dark"] .help-card b,
+html[data-theme="dark"] .section-head h2,
+html[data-theme="dark"] .page-intro h1,
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .promo h3,
+html[data-theme="dark"] .card-body strong,
+html[data-theme="dark"] .service-detail h2,
+html[data-theme="dark"] .contact-form h2,
+html[data-theme="dark"] .contact-info h2 { color:var(--dark); }
+html[data-theme="dark"] .top-search,
+html[data-theme="dark"] .contact-form input,
+html[data-theme="dark"] .contact-form select,
+html[data-theme="dark"] .contact-form textarea,
+html[data-theme="dark"] .auth-form input,
+html[data-theme="dark"] .match-bar select { color:var(--text); background:#1d1f1c; border-color:#4b4d45; }
+html[data-theme="dark"] .top-search input,
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder { color:#aaa99e; }
+html[data-theme="dark"] .about-hero,
+html[data-theme="dark"] .adoption-hero,
+html[data-theme="dark"] .client-welcome,
+html[data-theme="dark"] .client-pet-callout,
+html[data-theme="dark"] .happy-tails,
+html[data-theme="dark"] .appointment-aside { color:var(--text); background:#292b26; }
+html[data-theme="dark"] .adoption-home .page-intro h1,
+html[data-theme="dark"] .adoption-home .about-hero h1,
+html[data-theme="dark"] .adoption-home .adoption-hero h1,
+html[data-theme="dark"] .adoption-home .section-head h2,
+html[data-theme="dark"] .adoption-home .contact-form h2,
+html[data-theme="dark"] .adoption-home .contact-info h2,
+html[data-theme="dark"] .adoption-home .service-detail h2,
+html[data-theme="dark"] .client-welcome h1,
+html[data-theme="dark"] .client-account-card h2,
+html[data-theme="dark"] .client-pet-callout h2,
+html[data-theme="dark"] .client-summary b,
+html[data-theme="dark"] .client-email b,
+html[data-theme="dark"] .appointment-aside h2,
+html[data-theme="dark"] .appointment-tip b,
+html[data-theme="dark"] .appointment-record b,
+html[data-theme="dark"] .client-section-heading h2 { color:var(--dark); }
+html[data-theme="dark"] .adoption-home .page-intro p,
+html[data-theme="dark"] .adoption-home .about-hero p,
+html[data-theme="dark"] .adoption-home .service-detail p,
+html[data-theme="dark"] .adoption-home .contact-info p,
+html[data-theme="dark"] .about-hero p,
+html[data-theme="dark"] .client-welcome p,
+html[data-theme="dark"] .client-summary p,
+html[data-theme="dark"] .client-account-card p,
+html[data-theme="dark"] .client-pet-callout p,
+html[data-theme="dark"] .client-demo-note,
+html[data-theme="dark"] .appointment-aside>p,
+html[data-theme="dark"] .appointment-tip small,
+html[data-theme="dark"] .appointment-record p,
+html[data-theme="dark"] .appointment-record small,
+html[data-theme="dark"] .species-note { color:#bdb5a9; }
+html[data-theme="dark"] .adoption-home .service-detail,
+html[data-theme="dark"] .adoption-home .contact-form,
+html[data-theme="dark"] .adoption-home .contact-info,
+html[data-theme="dark"] .adoption-home .stat-card,
+html[data-theme="dark"] .adoption-home .category,
+html[data-theme="dark"] .adoption-step,
+html[data-theme="dark"] .client-summary article,
+html[data-theme="dark"] .client-account-card,
+html[data-theme="dark"] .appointment-record,
+html[data-theme="dark"] .appointment-empty,
+html[data-theme="dark"] .species-categories .pet-category,
+html[data-theme="dark"] .testimonial-grid blockquote { border-color:var(--line); background:#242622; }
+html[data-theme="dark"] .adoption-home .footer,
+html[data-theme="dark"] .adoption-footer { color:#aaa69b; background:#20211e; border-color:var(--line); }
+html[data-theme="dark"] .adoption-footer>div:not(.footer-about)>b,
+html[data-theme="dark"] .resource-grid b,
+html[data-theme="dark"] .adoption-guide .resource-grid article>b { color:#e4ddd2; }
+html[data-theme="dark"] .adoption-footer>div:not(.footer-about)>a,
+html[data-theme="dark"] .footer-about p,
+html[data-theme="dark"] .copyright,
+html[data-theme="dark"] .resource-grid small,
+html[data-theme="dark"] .adoption-guide .resource-grid article>small { color:#b3aa9f; }
+html[data-theme="dark"] .resource-grid a,
+html[data-theme="dark"] .adoption-home .adoption-guide .resource-grid article { background:#2b2d28; }
+html[data-theme="dark"] .pet-category,
+html[data-theme="dark"] .species-icon,
+html[data-theme="dark"] .client-summary article>span,
+html[data-theme="dark"] .client-email,
+html[data-theme="dark"] .appointment-tip>span,
+html[data-theme="dark"] .auth-tabs,
+html[data-theme="dark"] .auth-disclaimer,
+html[data-theme="dark"] .vet-tip-grid article { color:#d5d0c4; background:#30332c; border-color:#494b42; }
+html[data-theme="dark"] .pet-category small,
+html[data-theme="dark"] .vet-tip-grid article>small { color:#b3aa9f; }
+html[data-theme="dark"] .vet-tip-grid article>b { color:#e4ddd2; }
+html[data-theme="dark"] .auth-card h2,
+html[data-theme="dark"] .auth-form label,
+html[data-theme="dark"] .auth-form input,
+html[data-theme="dark"] .auth-tabs button,
+html[data-theme="dark"] .auth-card>p:not(.auth-status):not(.auth-disclaimer),
+html[data-theme="dark"] .auth-disclaimer { color:#ded7cb; }
+html[data-theme="dark"] .auth-tabs button.selected { color:#eef0e4; background:#414539; }
+html[data-theme="dark"] .auth-card>.eyebrow,
+html[data-theme="dark"] .client-welcome .eyebrow,
+html[data-theme="dark"] .client-pet-callout .eyebrow { color:#c2cc9c; }
+html[data-theme="dark"] .client-avatar { color:#d5dfb9; background:#34382f; border-color:#55574b; }
+html[data-theme="dark"] .species-icon { color:#c4cf9f; }
+html[data-theme="dark"] .species-icon svg { stroke:currentColor; }
+html[data-theme="dark"] .appointment-status,
+html[data-theme="dark"] .appointment-record span { color:#d0d9ad; }
+html[data-theme="dark"] .mobile-menu-toggle { background:#242622; border-color:#4b4d45; }
+html[data-theme="dark"] .mobile-menu-toggle span { background:#d5dfb9; }
+html[data-theme="dark"] .theme-toggle { color:#f0cf75; background:#30332c; border-color:#55574b; }
+html[data-theme="dark"] .theme-toggle:hover { background:#3a3e34; }
+.theme-toggle { width:36px; height:36px; display:inline-grid; place-items:center; flex:0 0 auto; padding:0; border:1px solid var(--line); border-radius:50%; color:var(--dark); background:transparent; font-size:18px; line-height:1; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+.theme-toggle:hover { background:var(--mint); }
+.theme-toggle:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
+html[data-theme="dark"] body.adoption-home .eyebrow { color:#cbd6a9; }
+html[data-theme="dark"] .adoption-section-title h2,
+html[data-theme="dark"] .happy-tails h2,
+html[data-theme="dark"] .impact-card.donate h2,
+html[data-theme="dark"] .adoption-step h2,
+html[data-theme="dark"] .pet-info h3,
+html[data-theme="dark"] .testimonial-grid b { color:var(--dark); }
+html[data-theme="dark"] .adoption-section-title p,
+html[data-theme="dark"] .adoption-hero-copy>p,
+html[data-theme="dark"] .hero-values small,
+html[data-theme="dark"] .happy-tails blockquote,
+html[data-theme="dark"] .happy-tails .tails-copy>small,
+html[data-theme="dark"] .impact-card.donate p,
+html[data-theme="dark"] .adoption-step p,
+html[data-theme="dark"] .pet-info p,
+html[data-theme="dark"] .testimonial-grid p { color:#c2baae; }
+html[data-theme="dark"] .doodle-heart,
+html[data-theme="dark"] .pets-title .text-link,
+html[data-theme="dark"] .adoption-step a,
+html[data-theme="dark"] .match-status { color:#d0d9ad; }
+html[data-theme="dark"] .contact-form label,
+html[data-theme="dark"] .appointment-form label { color:#ded7cb; }
+html[data-theme="dark"] .adoption-home .notice,
+html[data-theme="dark"] .appointment-status { color:#cbd6a9; }
+html[data-theme="dark"] .auth-status { color:#f0a197; }
+html[data-theme="dark"] .stat-card strong { color:#cbd6a9; }
+html[data-theme="dark"] .pet-info span { color:#e0d9cd; background:#3a3c35; }
+html[data-theme="dark"] .donation-art,
+html[data-theme="dark"] .clinic-icon-art { color:#d0d9ad; background:#34382f; border-color:#55574b; }
